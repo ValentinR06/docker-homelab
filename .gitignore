@@ -1,0 +1,9 @@
+# runtime data / configs
+homeassistant/config/
+homeassistant/config.bak/
+pihole/etc-pihole/
+portainer/data/
+
+# secrets
+.env
+*.env
